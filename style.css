@@ -1,0 +1,25 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+.login-box {
+    width: 350px;
+}
+
+.sidebar {
+    background-color: #1f2937;
+    min-height: 100vh;
+}
+
+.subject-card {
+    transition: 0.3s;
+}
+
+.subject-card:hover {
+    transform: scale(1.03);
+}
+
+.progress {
+    height: 10px;
+}
